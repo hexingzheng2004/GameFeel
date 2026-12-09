@@ -7,7 +7,7 @@ together to make player interaction feel responsive.
 ![C#](https://img.shields.io/badge/C%23-100%25-239120?logo=csharp)
 
 ## Demo Video
-▶ [Watch the 60-second gameplay demo](<YOUR_VIDEO_LINK>)
+▶ [Watch the 41-second gameplay demo](https://b23.tv/2EtNBqV)
 
 ## Overview
 This project was built as a personal study of game feel rather than as a full game. The goal
